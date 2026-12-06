@@ -39,17 +39,29 @@ The skill needs a tool that runs Figma Plugin API JavaScript on the file, and ed
 - the Figma agent;
 - any LLM client connected to the Figma MCP server, through the `use_figma` tool.
 
-So far it has only been tested through the Figma MCP server.
-
 ## Install
 
-For Claude Code:
+### Figma
+
+In Figma, open Agent, click the + icon, choose Skills, then Add Skill, and add `SKILL.md` from this repository.
+
+### Claude Code
 
 ```bash
 git clone https://github.com/DenisR22/figma-component-description ~/.claude/skills/figma-component-description
 ```
 
-For other clients, put `SKILL.md` in a folder named `figma-component-description` inside the client's skills directory.
+### Codex
+
+```bash
+git clone https://github.com/DenisR22/figma-component-description ~/.agents/skills/figma-component-description
+```
+
+You can also ask Codex's built-in skill installer (`$skill-installer`) to install it from this repository. Codex picks up new skills automatically; restart it if the skill does not appear.
+
+### Other clients
+
+Put `SKILL.md` in a folder named `figma-component-description` inside the client's skills directory.
 
 ## Use
 
