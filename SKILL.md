@@ -7,7 +7,7 @@ description: Writes the English description of a Figma component or component se
 
 Generates a component description from its property schema, writes it to the node and reads it back. The description is always in English. Talk to the user in their own language.
 
-A designer reads this text in the assets panel and the properties panel, in passing, right before placing or configuring an instance. Every rule below follows from that reader: say what the component is for and how to configure it, in under 1000 characters, never what it looks like.
+Two readers use this text. A designer reads it in the assets panel and the properties panel, in passing, right before placing or configuring an instance. An agent that builds screens with the library reads it to learn what the component is for, how to use it, what it is built from (variants, properties, slots) and which combinations exist. Every rule below follows from these readers: say what the component is for and how to configure it, in under 1000 characters, never what it looks like. Exact property names and options serve both: the designer searches for them, and the agent uses them to set an instance's properties.
 
 ## Tools
 
@@ -126,7 +126,7 @@ VARIANT properties only, one line each: the property, then its options.
 
 - Names and options exactly as in the schema, casing included: size, not Size; xs, not XS.
 - Explain an option only when its name does not carry its meaning. size: xs, sm, md, lg needs nothing. emphasis: high, medium, low may need a few words.
-- Coupled properties: compare combinations from the read with every combination the options allow. A missing combination is one a designer cannot get. When the gaps follow a rule (no iconOnly: true at size: xs), state that rule in one line. Invalid combinations are the most common source of misuse.
+- Coupled properties: compare combinations from the read with every combination the options allow. A missing combination is one a designer or an agent cannot get. When the gaps follow a rule (no iconOnly: true at size: xs), state that rule in one line. Invalid combinations are the most common source of misuse.
 - Inconsistent casing across properties or options (size next to State) is a schema problem. Mirror the schema and report it; do not normalize it.
 
 No VARIANT property: leave the section out. Do not write "None".

@@ -2,7 +2,7 @@
 
 An agent skill that writes the description of a Figma component or component set from its property schema, applies it to the node and reads it back.
 
-The description is for the designer who reads it in the assets panel or the properties panel, right before placing or configuring an instance. It says what the component is for and how to configure it, in English, in under 1000 characters.
+A designer reads the description in the assets panel or the properties panel, right before placing or configuring an instance. An agent that builds screens with the library reads it too, to learn what the component is for, how to use it, what it is built from (its variants, properties and slots) and which combinations are possible. The description is in English and stays under 1000 characters.
 
 ## What it does
 
